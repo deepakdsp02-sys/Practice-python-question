@@ -1,10 +1,10 @@
-# adding two number 
+# Input the base and height from the user
 
-num1 = float(input("Enter the first number for addition: "))
-num2 = float(input("Enter the second number for addition: "))
-sum_result = num1 + num2
-print(f"sum: {num1} + {num2} = {sum_result}")
+base = float(input("Enter the length of the base of the triangle: "))
+height = float(input("Enter the height of the triangle: "))
 
-#  Enter the first number for addition: 4   
-# Enter the second number for addition: 5
-# sum: 4.0 + 5.0 = 9.0
+# Calculate the area of the triangle
+area = 1/2 * base * height
+
+# Display the result
+print(f"The area of the triangle is: {area}")
