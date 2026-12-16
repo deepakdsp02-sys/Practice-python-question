@@ -1,10 +1,6 @@
-# Input the base and height from the user
+celsius = float(input("Enter temperature in Celsius: "))
 
-base = float(input("Enter the length of the base of the triangle: "))
-height = float(input("Enter the height of the triangle: "))
+# Conversion formula: Fahrenheit = (Celsius * 9/5) + 32
+fahrenheit = (celsius * 9/5) + 32
 
-# Calculate the area of the triangle
-area = 1/2 * base * height
-
-# Display the result
-print(f"The area of the triangle is: {area}")
+print (celsius "degrees Celsius is equal to ",fahrenheit " degrees Fahr ")
