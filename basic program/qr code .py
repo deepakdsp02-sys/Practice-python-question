@@ -11,6 +11,6 @@ def generate_qr(data, filename):
     qr.show()
 # Function calling
 generate_qr(
-    "https://github.com/deepakdsp02-sys",
-    "my_qrcode11.png"
+    "https://pynative.com/python-basic-exercise-for-beginners/",
+    "python practic.png"
 )
