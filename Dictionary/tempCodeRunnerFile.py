@@ -1,9 +1,10 @@
-keys = ["name", "age", "city"]
-values = ["Deepak", 22, "Bhopal"]
+my_dict = {
+    "apple": 50,
+    "banana": 20,
+    "mango": 40,
+    "orange": 10
+}
 
-my_dict = {}
+result = dict(sorted(my_dict.items(), key=lambda x: x[1]))
 
-for i in range(len(keys)):
-    my_dict[keys[i]] = values[i]
-
-print(my_dict)
+print(result)
