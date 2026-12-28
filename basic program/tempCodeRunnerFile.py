@@ -1,15 +1,10 @@
-num = int(input("Enter a number: "))
+numbers = [1, 2, 4, 6, 7, 9]
 
-if num > 1:
+missing = []
 
-    for i in range(2, num):
+for i in range(min(numbers), max(numbers) + 1):
 
-        if num % i == 0:
-            print("Not a Prime Number")
-            break
+    if i not in numbers:
+        missing.append(i)
 
-    else:
-        print("Prime Number")
-
-else:
-    print("Not a Prime Number")
+print("Missing numbers:", missing)
